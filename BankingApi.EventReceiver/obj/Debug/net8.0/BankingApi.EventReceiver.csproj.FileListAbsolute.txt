@@ -1,0 +1,15 @@
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\bin\Debug\net8.0\BankingApi.EventReceiver.deps.json
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\bin\Debug\net8.0\BankingApi.EventReceiver.runtimeconfig.json
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\bin\Debug\net8.0\BankingApi.EventReceiver.dll
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\bin\Debug\net8.0\BankingApi.EventReceiver.pdb
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.csproj.AssemblyReference.cache
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.AssemblyInfoInputs.cache
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.AssemblyInfo.cs
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.csproj.CoreCompileInputs.cache
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.sourcelink.json
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.dll
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\refint\BankingApi.EventReceiver.dll
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.pdb
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\BankingApi.EventReceiver.genruntimeconfig.cache
+D:\Gale\work\BankingEventReceiver\BankingApi.EventReceiver\obj\Debug\net8.0\ref\BankingApi.EventReceiver.dll
